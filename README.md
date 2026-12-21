@@ -41,7 +41,9 @@ Routewise Commute is a web-based urban transit guide for commuters in Accra. Use
 
 ## AI Accountability & Attribution
 | Tool | Task | Personal verification |
+
 | ChatGPT/Codex | HTML, CSS, JavaScript and debugging guidance | Tested forms, search and saved routes |
+
 | Figma | Interface design | Compared desktop and mobile layouts |
 
 ## Personal Reflection
