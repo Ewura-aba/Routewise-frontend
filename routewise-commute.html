@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Routewise Commute</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+         <h3>Routewise Commute</h3>
+
+        <button class="menu-toggle" type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="main-nav">
+         ☰
+        </button>
+
+         <nav id ="main-nav">
+            <a href="#directory">Routes</a>
+            <a href="#safety-guide">Safety Guide</a>
+            <a href="#add-route">+ Add Route</a>
+         </nav>
+        </div>
+    </header>
+   
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Find your way across Accra.</h1>
+                <p>Find shared rides, compare fares, and share the routes you know!</p>
+            </div>
+            <aside class="ride-guide">
+                <h6>WAYS TO RIDE
+                    <span>ACCRA</span>
+                </h6>
+                <Ul>
+                    <li>Tro-tro<span>01</span></li>
+                    <li>Shared Taxi<span>02</span></li>
+                    <li>Bus<span>03</span></li>
+                </Ul>
+            </aside>
+        
+        <div class="container topbar-inner">
+        <section id="search">
+            <h2>Find a Route</h2>
+            <p>Fares and travel times are illustrative, not live.</p>
+
+            <form id="search-form">
+                <div class="search-field">
+                <label for="origin">Origin</label>
+                <input type="text" id="origin" placeholder="e.g. Circle" required>
+                </div>
+
+                <div class="search-field">
+                <label for="destination">Destination</label>
+                <input type="text" id="destination" placeholder="e.g. Airport" required>
+                </div>
+
+                <div class="search-field">
+                <label for="mode">Transit Mode</label>
+                <select id="mode">
+                    <option value="">Any mode</option>
+                    <option value="shared-taxi">Shared Taxi</option>
+                    <option value="tro-tro">Tro-tro</option>
+                    <option value="bus">Bus</option>
+                </select>
+                </div>
+
+                <div class="search-field">
+                <label for="fare-range">Fare Range</label>
+                <select id="fare-range">
+                    <option value="">Any Fare</option>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+                </div>
+                
+                <button type="submit">Search</button>
+            </form>
+        </section>
+        </div>
+     </section>
+       
+        <div class="directory-layout">
+        <section id="directory">
+            <h2>Route Directory</h2>
+            <p>Fares and travel times are illustrative, not live.</p>
+
+            <button type="button" id="show-saved">Show saved routes</button>
+            <div id="route-list"></div>
+        </section>  
+
+            <section id="add-route">
+            <h4>Community Routes</h4>
+            <h2>Add a Route</h2>
+            <p><small>Share your knowledge of routes with the community. Fill in the details below:</small></p>
+            <form id="route-form">
+                 <!-- Origin, destination, mode, fare, travel time, peak-hour note -->
+                <label for="route-origin">Origin:</label>   
+                 <input type="text" id="route-origin" placeholder="e.g. Circle" required>
+                <label for="route-destination">Destination:</label>
+                <input type="text" id="route-destination" placeholder="e.g. Airport" required>
+                <label for="route-mode">Mode:</label>
+                <select id="route-mode">
+                    <option value="">Select Mode</option>
+                    <option value="shared-taxi">Shared Taxi</option>
+                    <option value="tro-tro">Tro-tro</option>
+                    <option value="bus">Bus</option>
+                </select>
+                <label for="route-fare">Fare:</label>
+                <input type="number" id="route-fare" placeholder=" e.g.15 " required>
+                <label for="route-travel-time">Travel Time (min):</label>
+                <input type="number" id="route-travel-time" placeholder="e.g. 30 " required>
+                <label for="route-peak-hour-note">Peak Hour Note:</label>
+                <textarea id="route-peak-hour-note" placeholder=" e.g.Add 5 mins on weekday mornings"></textarea>
+                <button type="submit">Add route ⇾ </button>
+            </form>
+        </section>
+        </div> 
+
+                <section id="safety-guide">
+                    <h2>Safety Guide</h2>
+                    <p>When using shared rides, always prioritize your safety. Here are some tips:</p>
+                    <ul>
+                        <li>Share your ride details with a friend or family member.</li>
+                        <li>Check the vehicle and driver credentials before boarding.</li>
+                        <li>Keep your belongings secure and avoid displaying valuables.</li>
+                        <li>Trust your instincts; if something feels off, don't hesitate to leave.</li>
+                    </ul>
+                </section> <!--saftey guide ends here-->
+    </main> <!--main content ends here-->
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Routewise Commute. All rights reserved.</p>
+            <p>Designed by Ewura Folson</p>
+        </div>
+    </footer>
+
+</body>
+</html>
